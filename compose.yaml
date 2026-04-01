@@ -1,0 +1,12 @@
+﻿services:
+  personalportoflioblog:
+    image: personalportoflioblog
+    build:
+      context: .
+      dockerfile: PersonalPortoflioBlog/Dockerfile
+    ports:
+      - "8080:8070"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:8070
+ 
